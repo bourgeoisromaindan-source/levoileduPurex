@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+
+
+<head>
+<meta charset="utf-8">  
+<title>Le voile du Purex</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background-color: hsla(0, 0%, 100%, 0.678); /* couleur de fond */;
+  text-align: center;
+  padding: 30px;
+}
+</style>
+  <style>
+    body {
+      background-image: url("fond.jpg"); /* Chemin de ton image */
+      background-size: cover;            /* L’image remplit toute la page */
+      background-position: center;       /* Centrer l’image */
+      background-repeat: no-repeat;      /* Pas de répétition */
+      font-family: Arial, sans-serif;
+      color: white;                      /* Texte lisible */
+    }
+</head>
+
+<body>
+<h1 style="color: rgb(0, 0, 0);">Le voile du Purex</h1>
+<h2 style="color: rgb(0, 0, 0);">Présenté par le groupe  <span style="color: rgb(202, 1, 1);">Redroom</span></h2>
+    
+    
+  <h1 style="color: rgb(0, 0, 0);">Questionnaire Initiatique – L’Ordre du Purex</h1>
+  <div class="question" style="color: rgb(0, 0, 0);">
+    1. Selon le Dossier 1, le Purex n’est pas seulement une substance, il représente :
+  </div>
+    <p><form id="quiz" style="color: rgb(0, 0, 0);">
+        <input type="radio" name="q1" value="a"> a) Une croyance religieuse imposée par l’Ordre<br>
+        <input type="radio" name="q1" value="b"> b) Une réalité biologique et technologique qui dépasse la science, la politique et la religion<br>
+        <input type="radio" name="q1" value="c"> c) Une poudre inoffensive utilisée pour le contrôle alimentaire<br>
+        <input type="radio" name="q1" value="d"> d) Un simple instrument de propagande médiatique<br>
+    </p>
+
+    <p>
+        <img src="https://cdn.discordapp.com/attachments/1425043708738408541/1425045115814285322/purex4.png?ex=68e6282f&is=68e4d6af&hm=08da062eab73fd990b9a3e1204ad5428beb754625292f50686c19a887c4dc1d3&" alt="photo du sol où l'on voit une étoile blanche avec des écritures au dessus" width="445" height="248">
+    </p>
+
+    <p><div class="question" style="color: rgb(0, 0, 0);">
+      2. Le texte décrit l’omniprésence du Purex. Lequel des énoncés suivants reflète le
+mieux cette diffusion ?
+    </div>
+    <p>
+        <input type="radio" name="q2" value="a"> a) Il est uniquement présent dans l’air et l’eau<br>
+        <input type="radio" name="q2" value="b"> b) Il imprègne l’air, l’eau et les aliments, transformant chaque action quotidienne en rite
+involontaire<br>
+        <input type="radio" name="q2" value="c"> c) Il ne se trouve que dans les zones industrielles et les laboratoires<br>
+        <input type="radio" name="q2" value="d"> d) Il agit uniquement sur les croyants de l’Ordre<br>
+    </p>
+
+    <p>
+            <img src="https://cdn.discordapp.com/attachments/1425043708738408541/1425045115486863371/purex3.png?ex=68e6282f&is=68e4d6af&hm=bc0c341a55fe2b3a7ab29a8044fb13b7c3e306db079c7314e47657ff285065a2&" alt="photo du sol où l'on voit une étoile blanche avec des écritures au dessus" width="445" height="248">
+    </p>
+
+    <p><div class="question" style="color: rgb(0, 0, 0);">
+      3. Quelle transformation biologique le Purex opère-t-il sur l’humanité selon le Dossier
+1 et le Dossier 7 ?
+    </div>
+    <p>
+        <input type="radio" name="q3" value="a"> a) Il affaiblit les individus et les rend dociles<br>
+        <input type="radio" name="q3" value="b"> b) Il prépare et relie les corps et les esprits à une fréquence collective maîtrisée par l’Ordre<br>
+        <input type="radio" name="q3" value="c"> c) Il provoque une dépendance chimique mais sans effets durables<br>
+        <input type="radio" name="q3" value="d"> d) Il agit seulement sur le plan psychologique<br></p>
+    </p>
+
+    <p>
+    <img src="https://cdn.discordapp.com/attachments/1425043708738408541/1425043754380693564/purex1.png?ex=68e626eb&is=68e4d56b&hm=e1437416edc0def661be940b618ef4de0afe04dc9610519a3893ec4e8b83e654&" alt="photo du sol où l'on voit une étoile blanche avec des écritures au dessus" width="445" height="248">
+</p>
+
+<p>
+    <br>
+    <br>
+    <button type="button" onclick="verifier()">Vérifier mes réponses</button>
+  </form>
+
+  <div class="resultat" id="resultat" style="color: rgb(0, 0, 0);"></div>
+  <div id="feedback1" style="display:none;"></div>
+  
+  <script>
+    function verifier() {
+      let score = 0;
+      let total = 3;
+
+      // Récupérer les réponses sélectionnées
+      let q1 = document.querySelector('input[name="q1"]:checked');
+      let q2 = document.querySelector('input[name="q2"]:checked');
+      let q3 = document.querySelector('input[name="q3"]:checked');
+
+    
+      // Vérifier les bonnes réponses
+      if (q1 && q1.value === "b") score++;
+      if (q2 && q2.value === "b") score++;
+      if (q3 && q3.value === "b") score++;
+
+      // Afficher le résultat
+      document.getElementById("resultat").textContent = 
+        `Ton score : ${score} / ${total}`;
+
+      // Afficher un message selon le score
+    let fb1 = document.getElementById("feedback1");
+    fb1.style.display = "block";
+
+        if (score === total) {
+            fb1.innerHTML = '<a href="https://youtu.be/xvFZjo5PgG0?si=aAh9VhbcONMf9I0d" target="_blank">Clique ici pour obtenir ta récompense</a>';
+            fb1.className = "feedback bonne";
+        } else {
+            fb1.textContent = "Tu as échoué à ce test. Adieu";
+            fb1.className = "feedback mauvaise";
+    }
+  }
+  </script>
+
+</body>
+</html>
